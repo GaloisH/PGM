@@ -1,0 +1,7 @@
+{
+  "ops": [
+    {"op": "patch", "plugin_id": "tool-fs", "config_patch": {"readLimit": 60}},
+    {"op": "patch", "plugin_id": "search", "config_patch": {"limit": 20}},
+    {"op": "patch", "plugin_id": "context", "config_patch": {"chars": 2500}}
+  ]
+}

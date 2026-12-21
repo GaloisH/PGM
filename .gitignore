@@ -1,0 +1,44 @@
+# Secrets (API keys)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local legacy engine
+/legacy/
+
+# Local docs and scripts (not public)
+docs/
+scripts/
+survey/
+.aris/
+.agents/
+.licenses/
+
+# Generated SVGs (selected ones live in assets/)
+examples/output/
+
+# Temporary files and tool artifacts
+.tmp/
+.dsh-acl-report/
+.claude/
+.vscode/
+.idea/
+
+# Local research scripts depending on private notes
+/experiments/
+
+# Local archives, datasets, run ledgers and reports
+/artifacts/
+
+# Local-only paper drafts and slides
+paper/
+
+# Local submission handoff
+/AGENTS.md

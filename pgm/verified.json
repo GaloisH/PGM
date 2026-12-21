@@ -1,0 +1,10 @@
+{
+  "files": {
+    "pallets__flask-5014": ["src/flask/blueprints.py"],
+    "psf__requests-1142": ["requests/models.py"]
+  },
+  "ops": [
+    {"op": "patch", "plugin_id": "tool-fs", "config_patch": {"read": true}},
+    {"op": "patch", "plugin_id": "route-policy", "config_patch": {"low": "text-model"}}
+  ]
+}
